@@ -1,109 +1,142 @@
-<html>
-	<head>
-		<script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/MathJax.js?config=default'></script>
-		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
-		<style>
-			h1 {
-				text-align: center;
-			}
-
-			.container {
-				margin: 0 auto;
-				padding: 60px 20%;
-			}
-
-			figure {
-				text-align: center;
-			}
-
-			img {
-				display: inline-block;
-			}
-
-			body {
-				font-family: 'Inter', sans-serif;
-			}
-		</style>
-	</head>
-	<body>
-		<div class="container">
-		<h1>CS184/284A Fall 2026 Homework 4 Write-Up</h1>
-		<div style="text-align: center;">Names: </div>
-
-		<br>
-
-		Link to webpage: (TODO) <a href="https://cs184.eecs.berkeley.edu/fa26">cs184.eecs.berkeley.edu/fa26</a>
-
-		<br>
-
-		Link to GitHub repository: (TODO) <a href="https://cs184.eecs.berkeley.edu/fa26">cs184.eecs.berkeley.edu/fa26</a>
-
-		<figure>
-			<img src="assets/clothsim.png" alt="Cloth draped over sphere" style="width:70%"/>
-			<figcaption>You can add images with captions!</figcaption>
-		</figure>
-
-		<!--
-		We've already added one heading per part, to make your write-up as navigable when grading. Please fit your write-up within these sections!
-		-->
-
-		<h2>Overview</h2>
-		Give a high-level overview of what you implemented in this homework. Think about what you've built as a whole. Share your thoughts on what interesting things you've learned from completing the homework.
-
-		<h2>Part 1: Masses and springs</h2>
-		Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-
-		<p>Here is an example 2x2 gridlike structure using an HTML table. Each <b>tr</b> is a row and each <b>td</b> is a column in that row. You might find this useful for framing and showing your result images in an organized fashion.</p>
-		<div style="display: flex; flex-direction: column; align-items: center;">
-			<table style="width: 100%; text-align: center; border-collapse: collapse;">
-			  <tr>
-				<td style="text-align: center;">
-				  <img src="assets/clothsim.png" width="400px"/>
-				  <figcaption>Caption goes here.</figcaption>
-				</td>
-				<td style="text-align: center;">
-				  <img src="assets/clothsim.png" width="400px"/>
-				  <figcaption>Caption goes here.</figcaption>
-				</td>
-			  </tr>
-			  <tr>
-				<td style="text-align: center;">
-				  <img src="assets/clothsim.png" width="400px"/>
-				  <figcaption>Caption goes here.</figcaption>
-				</td>
-				<td style="text-align: center;">
-				  <img src="assets/clothsim.png" width="400px"/>
-				  <figcaption>Caption goes here.</figcaption>
-				</td>
-			  </tr>
-			</table>
-		</div>
-
-		<h2>Part 2: Simulation via numerical integration</h2>
-		Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-
-		<h2>Part 3: Handling collisions with other objects</h2>
-		Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-
-		<h2>Part 4: Handling self-collisions</h2>
-		Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-
-		<h2>Part 5: Shaders</h2>
-		Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-
-		<h2>(Optional) Part 6: Extra Credit - Additional cloth simulation features!</h2>
-		Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-		
-		<h2>Additional Notes (please remove)</h2>
-		<ul>
-			<li>You can also add code if you'd like as so: <code>code code code</code></li>
-			<li>If you'd like to add math equations, 
-				<ul>
-					<li>You can write inline equations like so: \( a^2 + b^2 = c^2 \)</li>
-					<li>You can write display equations like so: \[ a^2 + b^2 = c^2 \]</li>
-				</ul>
-			</li>
-		</ul>
-		</div>
-	</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HW4 - Cloth simulation | Team 19</title><style>*{box-sizing:border-box}body{margin:0;background:white;color:#111;font:16px/1.4 Arial,Helvetica,sans-serif}main{max-width:920px;margin:auto;padding:42px 30px 70px}h1{font-size:30px;line-height:1.2;text-align:center;margin:0 0 24px}h2{font-size:23px;line-height:1.25;margin:30px 0 14px}h3{font-size:18px;line-height:1.3;margin:24px 0 12px}p{margin:0 0 14px}h1+p{text-align:center;margin-bottom:22px}a{color:#00e;text-underline-offset:2px}.gallery{display:grid;gap:12px;margin:18px 0 22px}.cols1{grid-template-columns:1fr}.cols2{grid-template-columns:repeat(2,minmax(0,1fr))}.cols3{grid-template-columns:repeat(3,minmax(0,1fr))}figure{margin:0}figure img{display:block;width:100%;height:auto}figcaption{font-size:14px;line-height:1.3;text-align:center;padding:7px 3px 0}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;margin:18px 0}th,td{padding:8px;border:1px solid #ccc;text-align:left}th{background:#eee}footer{margin-top:30px;color:#555;font-size:12px}@media(max-width:620px){main{padding:28px 18px}.cols2,.cols3{grid-template-columns:1fr}h1{font-size:27px}}@media print{main{padding:0}h2,h3{break-after:avoid}.gallery{break-inside:avoid}a{color:#00e}}</style></head><body><main>
+<h1 id="cs184-284a-fall-2026-homework-4-write-up">CS184/284A Fall 2026 Homework 4 Write-Up</h1>
+<p>Names: Team 19</p>
+<p>Link to webpage: <a href="https://cal-cs184-student.github.io/hw4-19-writeup/">https://cal-cs184-student.github.io/hw4-19-writeup/</a></p>
+<h2 id="overview">Overview</h2>
+<p>In this homework I made a cloth simulator using point masses and springs. The springs hold the cloth together, Verlet integration moves it, and collision checks keep it outside other objects and help it fold on itself. I also implemented the GLSL shaders. Changing the simulation parameters made a big difference even though the cloth started from the same grid. The extra features are wind, a box collider, object movement controls, and a custom shader.</p>
+<h2 id="part-1--masses-and-springs">Part 1: Masses and springs</h2>
+<p>I build the point masses row by row, using index y * num_width_points + x. Horizontal cloth lies in the xz plane at y = 1. Vertical cloth lies in the xy plane with a small random z offset between -0.001 and 0.001. I mark the listed pinned points, then add the springs after all the masses exist so their pointers stay valid.</p>
+<p>Structural springs connect a point to its left and upper neighbors. Shearing springs connect the two upper diagonals. Bending springs reach two points left and two points up. Here is pinned2.json before the simulation starts:</p>
+<div class="gallery cols3">
+<figure><img loading="lazy" src="./assets/images/wireframe_no_shear.png" alt="Structural and bending; shearing off"><figcaption>Structural and bending; shearing off</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/wireframe_shear_only.png" alt="Only shearing"><figcaption>Only shearing</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/wireframe_all.png" alt="All constraints"><figcaption>All constraints</figcaption></figure>
+</div>
+<h2 id="part-2--simulation-via-numerical-integration">Part 2: Simulation via numerical integration</h2>
+<p>At each step I clear the forces, add mass times the external acceleration, and add equal and opposite spring forces using Hooke&#x27;s law. Bending uses 0.2 times ks. For each unpinned mass, Verlet updates the position with x_new = x + (1 - damping/100) * (x - x_old) + (force/mass) * dt^2. Then I save x as the previous position. I also shorten springs that exceed 1.1 times their rest length, splitting the correction between free endpoints or giving it all to the free endpoint if the other one is pinned.</p>
+<p>All comparisons below use 90 simulation frames per second and 30 substeps per frame. Early images are at 1 second and late images at 8 seconds. Unless a caption changes it, ks = 5000, density = 150, and damping = 0.2%. Each run restarts from the same scene.</p>
+<h3 id="spring-stiffness">Spring stiffness</h3>
+<div class="gallery cols3">
+<figure><img loading="lazy" src="./assets/images/pinned_ks_500_early.png" alt="ks = 500, 1 s"><figcaption>ks = 500, 1 s</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/pinned_ks_5000_early.png" alt="ks = 5000, 1 s"><figcaption>ks = 5000, 1 s</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/pinned_ks_50000_early.png" alt="ks = 50000, 1 s"><figcaption>ks = 50000, 1 s</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/pinned_ks_500_late.png" alt="ks = 500, 8 s"><figcaption>ks = 500, 8 s</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/pinned_ks_5000_late.png" alt="ks = 5000, 8 s"><figcaption>ks = 5000, 8 s</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/pinned_ks_50000_late.png" alt="ks = 50000, 8 s"><figcaption>ks = 50000, 8 s</figcaption></figure>
+</div>
+<p>With ks = 500 the cloth stretches more and its bottom hangs lower. It is also still moving a little after 8 seconds. With ks = 50000, the cloth holds its shape more strongly and has less stretch. The default is between those two. The 10% spring corrections also limit the differences, since the cloth cannot simply stretch without resistance.</p>
+<h3 id="density">Density</h3>
+<div class="gallery cols3">
+<figure><img loading="lazy" src="./assets/images/pinned_density_15_early.png" alt="Density = 15, 1 s"><figcaption>Density = 15, 1 s</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/pinned_ks_5000_early.png" alt="Density = 150, 1 s"><figcaption>Density = 150, 1 s</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/pinned_density_1500_early.png" alt="Density = 1500, 1 s"><figcaption>Density = 1500, 1 s</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/pinned_density_15_late.png" alt="Density = 15, 8 s"><figcaption>Density = 15, 8 s</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/pinned_ks_5000_late.png" alt="Density = 150, 8 s"><figcaption>Density = 150, 8 s</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/pinned_density_1500_late.png" alt="Density = 1500, 8 s"><figcaption>Density = 1500, 8 s</figcaption></figure>
+</div>
+<p>Lower density gives the springs more influence compared with each point&#x27;s mass, so the cloth behaves more stiffly. Higher density gives more sag and a longer drape. Gravity alone has the same acceleration at every density; the difference comes from the spring force divided by mass. The low-density result is very similar to the high-ks result for that reason.</p>
+<h3 id="damping">Damping</h3>
+<div class="gallery cols3">
+<figure><img loading="lazy" src="./assets/images/pinned_damping_0_early.png" alt="Damping = 0%, 1 s"><figcaption>Damping = 0%, 1 s</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/pinned_ks_5000_early.png" alt="Damping = 0.2%, 1 s"><figcaption>Damping = 0.2%, 1 s</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/pinned_damping_0.8_early.png" alt="Damping = 0.8%, 1 s"><figcaption>Damping = 0.8%, 1 s</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/pinned_damping_0_late.png" alt="Damping = 0%, 8 s"><figcaption>Damping = 0%, 8 s</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/pinned_ks_5000_late.png" alt="Damping = 0.2%, 8 s"><figcaption>Damping = 0.2%, 8 s</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/pinned_damping_0.8_late.png" alt="Damping = 0.8%, 8 s"><figcaption>Damping = 0.8%, 8 s</figcaption></figure>
+</div>
+<p>Without damping, the cloth keeps swinging and rippling, even in the later image. The default loses that motion and settles. At 0.8%, the initial fall is slower because more of the previous motion is removed at every substep. Damping changes how the cloth gets to rest, so a screenshot at one time can catch different stages of the motion.</p>
+<div class="gallery cols1">
+<figure><img loading="lazy" src="./assets/images/pinned4_rest.png" alt="pinned4.json at rest, 10 s; default parameters"><figcaption>pinned4.json at rest, 10 s; default parameters</figcaption></figure>
+</div>
+<h2 id="part-3--collisions-with-spheres-and-planes">Part 3: Collisions with spheres and planes</h2>
+<p>For a point inside a sphere, I find the surface point along the direction from the sphere center to the mass. I move from last_position toward that point, scaled by 1 - friction. A fallback direction handles a point exactly at the center. For a plane, I compare the signed distances of the old and new positions. If the mass crosses the plane, I project it back to its original side with a small surface offset and the same friction factor. Pinned masses stay fixed.</p>
+<div class="gallery cols3">
+<figure><img loading="lazy" src="./assets/images/sphere_ks_500.png" alt="Sphere, ks = 500, after 8 s"><figcaption>Sphere, ks = 500, after 8 s</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/sphere_ks_5000.png" alt="Sphere, ks = 5000, after 8 s"><figcaption>Sphere, ks = 5000, after 8 s</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/sphere_ks_50000.png" alt="Sphere, ks = 50000, after 8 s"><figcaption>Sphere, ks = 50000, after 8 s</figcaption></figure>
+</div>
+<p>The softer cloth wraps closer around the sphere and its edges hang lower. The stiffer cloth spreads out more and keeps a wider shape. All three are almost still here: their average point speeds are below 0.002 scene units per second. These use density 150 and damping 0.2%.</p>
+<div class="gallery cols1">
+<figure><img loading="lazy" src="./assets/images/plane_rest.png" alt="Cloth resting on the plane, after 2.67 s"><figcaption>Cloth resting on the plane, after 2.67 s</figcaption></figure>
+</div>
+<h2 id="part-4--self-collisions">Part 4: Self-collisions</h2>
+<p>I divide space into boxes and put point-mass pointers into a spatial hash each substep. Integer box coordinates get exact float IDs for the starter&#x27;s map. For each mass, I check its own box and the 26 neighboring boxes, skipping itself. If a pair is closer than twice the thickness, I add a push away from the other point. I average those pushes and divide by the number of simulation substeps. Coincident points use their starting separation as a fallback direction.</p>
+<div class="gallery cols3">
+<figure><img loading="lazy" src="./assets/images/self_early.png" alt="Early contact: 12 frames"><figcaption>Early contact: 12 frames</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/self_middle.png" alt="Folding: 45 frames"><figcaption>Folding: 45 frames</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/self_late.png" alt="Later state: 360 frames"><figcaption>Later state: 360 frames</figcaption></figure>
+</div>
+<p>The lower edge hits the plane first, then the rest of the cloth folds down onto it. The later state is a low stack of folds. It still spreads and moves slowly, which is expected for this simple point-based model. This is not a full triangle collision solver, so it cannot guarantee that every possible surface intersection is prevented.</p>
+<div class="gallery cols3">
+<figure><img loading="lazy" src="./assets/images/self_ks_500.png" alt="ks = 500"><figcaption>ks = 500</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/self_compare.png" alt="ks = 5000"><figcaption>ks = 5000</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/self_ks_50000.png" alt="ks = 50000"><figcaption>ks = 50000</figcaption></figure>
+</div>
+<div class="gallery cols3">
+<figure><img loading="lazy" src="./assets/images/self_density_15.png" alt="Density = 15"><figcaption>Density = 15</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/self_compare.png" alt="Density = 150"><figcaption>Density = 150</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/self_density_1500.png" alt="Density = 1500"><figcaption>Density = 1500</figcaption></figure>
+</div>
+<p>These parameter comparisons are all at frame 90. Lower ks or higher density makes it easier for gravity to compress the cloth into tighter folds. Higher ks or lower density resists that bending more. Since the fold can change direction as it develops, I compare the overall shape and spread rather than expecting the same crease in every image.</p>
+<h2 id="part-5--shaders">Part 5: Shaders</h2>
+<p>A shader is a small program that runs on the GPU. The vertex shader transforms each vertex and passes along values like its normal and UV coordinates. Rasterization interpolates those values over the triangles. The fragment shader then uses them to choose the color. I transform normals with the inverse transpose and shade both sides of the cloth, so a visible back face is not left black just because of its winding.</p>
+<h3 id="blinn-phong">Blinn-Phong</h3>
+<p>Ambient adds a small constant base color. Diffuse uses the angle between the normal and the light direction, so a surface facing the light is brighter. Specular uses the halfway direction between the light and viewer, raised to a power, to make a shiny highlight. I use exponent 64 and inverse-square light falloff. The component selector lets me show each part separately:</p>
+<div class="gallery cols2">
+<figure><img loading="lazy" src="./assets/images/phong_ambient.png" alt="Ambient only"><figcaption>Ambient only</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/phong_diffuse.png" alt="Diffuse only"><figcaption>Diffuse only</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/phong_specular.png" alt="Specular only"><figcaption>Specular only</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/phong_full.png" alt="Full Blinn-Phong"><figcaption>Full Blinn-Phong</figcaption></figure>
+</div>
+<h3 id="texture-mapping">Texture mapping</h3>
+<p>The texture shader samples u_texture_1 using the interpolated UV coordinates. I made custom_cloth.png as an orange, blue, and cream checker pattern with thinner lines to suggest a weave. The original supplied textures are still included.</p>
+<div class="gallery cols1">
+<figure><img loading="lazy" src="./assets/images/texture_cloth.png" alt="Custom texture on the cloth"><figcaption>Custom texture on the cloth</figcaption></figure>
+</div>
+<h3 id="bump-and-displacement-mapping">Bump and displacement mapping</h3>
+<p>Both use my ripple_height.png, not the default texture_2.png. Bump mapping samples nearby height values in u and v, then uses the tangent, bitangent, and normal to tilt the shading normal. The surface itself stays in the same place. Displacement also moves vertices along their original normals by height * height_scaling. I use height scaling 0.15 and normal scaling 50 for these comparisons.</p>
+<div class="gallery cols2">
+<figure><img loading="lazy" src="./assets/images/bump_cloth.png" alt="Bump mapping on cloth"><figcaption>Bump mapping on cloth</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/bump_sphere_128.png" alt="Bump mapping on sphere"><figcaption>Bump mapping on sphere</figcaption></figure>
+</div>
+<div class="gallery cols2">
+<figure><img loading="lazy" src="./assets/images/bump_sphere_16.png" alt="Bump: 16 x 16 sphere"><figcaption>Bump: 16 x 16 sphere</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/displacement_sphere_16.png" alt="Displacement: 16 x 16 sphere"><figcaption>Displacement: 16 x 16 sphere</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/bump_sphere_128.png" alt="Bump: 128 x 128 sphere"><figcaption>Bump: 128 x 128 sphere</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/displacement_sphere_128.png" alt="Displacement: 128 x 128 sphere"><figcaption>Displacement: 128 x 128 sphere</figcaption></figure>
+</div>
+<p>Bump mapping changes the highlights but leaves the silhouette alone. Displacement changes the outline too. The coarse sphere has fewer vertices to move, so its displaced outline looks more angular. With 128 x 128, the geometry follows the height pattern more smoothly. Extra geometry helps displacement much more than it helps the height detail in a fragment shader.</p>
+<h3 id="mirror-shading">Mirror shading</h3>
+<p>I reflect the direction from the camera to the fragment across its normal and look up that direction in the cubemap. This gives the surface an environment reflection. It does not trace reflected rays against the cloth or sphere, so it only reflects the environment map.</p>
+<div class="gallery cols2">
+<figure><img loading="lazy" src="./assets/images/mirror_cloth.png" alt="Mirror cloth"><figcaption>Mirror cloth</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/mirror_sphere.png" alt="Mirror sphere"><figcaption>Mirror sphere</figcaption></figure>
+</div>
+<p>The custom shader is shown with the extra features below.</p>
+<h2 id="part-6--extra-credit">Part 6: Extra credit</h2>
+<h3 id="wind">Wind</h3>
+<p>I added a wind field that changes with position and simulation time. Its pressure depends on the cloth normal and the wind&#x27;s normal speed, so cloth facing the wind gets pushed more. The GUI has a wind-strength box. Here the top two corners are pinned; the right image uses wind strength 25 at 4 seconds. The wind bends the cloth outward and keeps it moving.</p>
+<div class="gallery cols2">
+<figure><img loading="lazy" src="./assets/images/wind_0.png" alt="Wind off"><figcaption>Wind off</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/wind_25.png" alt="Spatially varying wind"><figcaption>Spatially varying wind</figcaption></figure>
+</div>
+<h3 id="a-box-collider">A box collider</h3>
+<p>I added a box scene and collision object. For a mass inside the box, I find the nearest face and project the mass just outside it, with friction. The box is also rendered as triangles. The cloth drapes over the flat top and corners, then reaches the ground plane. It is still settling in this image.</p>
+<div class="gallery cols1">
+<figure><img loading="lazy" src="./assets/images/box_rest.png" alt="Box collider, after 8 s"><figcaption>Box collider, after 8 s</figcaption></figure>
+</div>
+<h3 id="moving-collision-objects">Moving collision objects</h3>
+<p>The GUI has six buttons to translate collision objects by 0.03 units along x, y, or z. These call the objects&#x27; translate method, which changes both their visible position and collision geometry. For the comparison below, I moved the sphere by 0.15 in x and y at frame 360 through the same translation method, then continued the simulation. A ground plane catches cloth that slides off.</p>
+<div class="gallery cols2">
+<figure><img loading="lazy" src="./assets/images/objects_before.png" alt="Sphere left in its original position"><figcaption>Sphere left in its original position</figcaption></figure>
+<figure><img loading="lazy" src="./assets/images/objects_after.png" alt="Sphere moved during the simulation"><figcaption>Sphere moved during the simulation</figcaption></figure>
+</div>
+<h3 id="custom-shader">Custom shader</h3>
+<p>My custom shader uses diagonal orange and blue bands from the UV coordinates. I round the diffuse brightness into three bands for a cartoon look and add a bright rim near the silhouette. Simulation time slowly moves the pattern, and the normal color control changes its blue base color.</p>
+<div class="gallery cols1">
+<figure><img loading="lazy" src="./assets/images/custom_cloth.png" alt="Custom striped shader"><figcaption>Custom striped shader</figcaption></figure>
+</div>
+<h2 id="checks-and-limitations">Checks and limitations</h2>
+<p>The numerical test executable passes 311 checks for grid topology, pins, forces, damping, stretch corrections, sphere/plane/box collisions, hash-cell boundaries, and stable simulation. The screenshots come from the actual OpenGL renderer on the Apple M5 Max, using fixed frame counts. Capture receipts record the commands, parameters, binary/shader hashes, and output hashes. Interactive GUI button behavior was not separately checked. The shared translation function is exercised by the captured comparison.</p>
+<p>Assignment specification: <a href="https://cs184.eecs.berkeley.edu/fa26/hw/hw4/">https://cs184.eecs.berkeley.edu/fa26/hw/hw4/</a></p>
+<footer>CS184 Homework 4 - Team 19 - November 27, 2026</footer></main></body></html>
